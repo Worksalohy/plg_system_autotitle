@@ -10,3 +10,21 @@ The administrator can define a default title in the plugin settings. If the user
 2. Sends a request using Joomla `com_ajax`
 3. Retrieves the plugin parameter (default title)
 4. Dynamically sets the article title field
+
+
+
+
+
+## Installation
+
+1. Download the ZIP from GitHub
+2. Go to Joomla Administrator → Extensions → Install
+3. Upload the ZIP file
+4. Enable the plugin
+
+## Usage
+
+1. Go to plugin settings and set a default title
+2. Create a new article
+3. The title field will be automatically filled
+4. You can still modify it manually
