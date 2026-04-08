@@ -1,0 +1,22 @@
+<extension type="plugin" group="system" method="upgrade" version="6.0">
+    <name>System - Auto Title</name>
+    <version>1.0.0</version>
+    <description>Automatically fill the article title using a predefined text.</description>
+
+    <files>
+        <filename plugin="autotitle">autotitle.php</filename>
+    </files>
+
+    <config>
+        <fields name="params">
+            <fieldset name="basic" label="Basic Settings">
+                <field 
+                    name="default_text" 
+                    type="text" 
+                    label="Default Title Text" 
+                    description="Text to auto-fill article title" 
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>
